@@ -1,70 +1,192 @@
-# Getting Started with Create React App
+# End-to-End CI/CD Pipeline with Jenkins, Docker, and AWS EC2
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This repository demonstrates a complete **CI/CD pipeline** for deploying a Node.js application using Jenkins, Docker, and AWS EC2. The project automates the process from code retrieval to deployment, ensuring **faster releases**, **reliability**, and **scalability**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- **Automated CI/CD Pipeline**  
+  Configured a three-stage Jenkins pipeline:
+  1. **Clone**: Retrieves source code from GitHub.
+  2. **Build**: Creates a Docker image using a Dockerfile.
+  3. **Deploy**: Runs a container with port mapping (3000:3000).
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Infrastructure Provisioning**  
+  Automated setup of AWS EC2 instances using **Terraform** and **Shell scripts**.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Scheduled Tasks**  
+  Cron jobs implemented for recurring automation tasks.
 
-### `npm test`
+- **Monitoring & Logging**  
+  Logs system performance and resolves issues proactively.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Container Orchestration**  
+  Kubernetes utilized for scaling and high availability of applications.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Technologies Used
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **AWS EC2** – Cloud virtual machines for deployment.
+- **Jenkins** – Automation server for CI/CD pipelines.
+- **Docker** – Containerization of applications.
+- **GitHub** – Source code repository.
+- **Node.js** – Backend application framework.
+- **Linux** – Operating system for servers and scripting.
+- **Terraform & Shell Scripts** – Infrastructure as Code and automation.
+- **Kubernetes** – Container orchestration for scalability.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Project Structure
+# End-to-End CI/CD Pipeline with Jenkins, Docker, and AWS EC2
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+This repository demonstrates a complete **CI/CD pipeline** for deploying a Node.js application using Jenkins, Docker, and AWS EC2. The project automates the process from code retrieval to deployment, ensuring **faster releases**, **reliability**, and **scalability**.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Features
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- **Automated CI/CD Pipeline**  
+  Configured a three-stage Jenkins pipeline:
+  1. **Clone**: Retrieves source code from GitHub.
+  2. **Build**: Creates a Docker image using a Dockerfile.
+  3. **Deploy**: Runs a container with port mapping (3000:3000).
 
-## Learn More
+- **Infrastructure Provisioning**  
+  Automated setup of AWS EC2 instances using **Terraform** and **Shell scripts**.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- **Scheduled Tasks**  
+  Cron jobs implemented for recurring automation tasks.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **Monitoring & Logging**  
+  Logs system performance and resolves issues proactively.
 
-### Code Splitting
+- **Container Orchestration**  
+  Kubernetes utilized for scaling and high availability of applications.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## Technologies Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- **AWS EC2** – Cloud virtual machines for deployment.
+- **Jenkins** – Automation server for CI/CD pipelines.
+- **Docker** – Containerization of applications.
+- **GitHub** – Source code repository.
+- **Node.js** – Backend application framework.
+- **Linux** – Operating system for servers and scripting.
+- **Terraform & Shell Scripts** – Infrastructure as Code and automation.
+- **Kubernetes** – Container orchestration for scalability.
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Project Structure
+# End-to-End CI/CD Pipeline with Jenkins, Docker, and AWS EC2
 
-### Advanced Configuration
+This repository demonstrates a complete **CI/CD pipeline** for deploying a Node.js application using Jenkins, Docker, and AWS EC2. The project automates the process from code retrieval to deployment, ensuring **faster releases**, **reliability**, and **scalability**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- **Automated CI/CD Pipeline**  
+  Configured a three-stage Jenkins pipeline:
+  1. **Clone**: Retrieves source code from GitHub.
+  2. **Build**: Creates a Docker image using a Dockerfile.
+  3. **Deploy**: Runs a container with port mapping (3000:3000).
 
-### `npm run build` fails to minify
+- **Infrastructure Provisioning**  
+  Automated setup of AWS EC2 instances using **Terraform** and **Shell scripts**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- **Scheduled Tasks**  
+  Cron jobs implemented for recurring automation tasks.
+
+- **Monitoring & Logging**  
+  Logs system performance and resolves issues proactively.
+
+- **Container Orchestration**  
+  Kubernetes utilized for scaling and high availability of applications.
+
+---
+
+## Technologies Used
+
+- **AWS EC2** – Cloud virtual machines for deployment.
+- **Jenkins** – Automation server for CI/CD pipelines.
+- **Docker** – Containerization of applications.
+- **GitHub** – Source code repository.
+- **Node.js** – Backend application framework.
+- **Linux** – Operating system for servers and scripting.
+- **Terraform & Shell Scripts** – Infrastructure as Code and automation.
+- **Kubernetes** – Container orchestration for scalability.
+
+---
+
+## Project Structure
+# End-to-End CI/CD Pipeline with Jenkins, Docker, and AWS EC2
+
+This repository demonstrates a complete **CI/CD pipeline** for deploying a Node.js application using Jenkins, Docker, and AWS EC2. The project automates the process from code retrieval to deployment, ensuring **faster releases**, **reliability**, and **scalability**.
+
+---
+
+## Features
+
+- **Automated CI/CD Pipeline**  
+  Configured a three-stage Jenkins pipeline:
+  1. **Clone**: Retrieves source code from GitHub.
+  2. **Build**: Creates a Docker image using a Dockerfile.
+  3. **Deploy**: Runs a container with port mapping (3000:3000).
+
+- **Infrastructure Provisioning**  
+  Automated setup of AWS EC2 instances using **Terraform** and **Shell scripts**.
+
+- **Scheduled Tasks**  
+  Cron jobs implemented for recurring automation tasks.
+
+- **Monitoring & Logging**  
+  Logs system performance and resolves issues proactively.
+
+- **Container Orchestration**  
+  Kubernetes utilized for scaling and high availability of applications.
+
+---
+
+## Technologies Used
+
+- **AWS EC2** – Cloud virtual machines for deployment.
+- **Jenkins** – Automation server for CI/CD pipelines.
+- **Docker** – Containerization of applications.
+- **GitHub** – Source code repository.
+- **Node.js** – Backend application framework.
+- **Linux** – Operating system for servers and scripting.
+- **Terraform & Shell Scripts** – Infrastructure as Code and automation.
+- **Kubernetes** – Container orchestration for scalability.
+
+---
+
+## Project Structure
+├── Dockerfile # Docker configuration for the Node.js app
+├── Jenkinsfile # Jenkins pipeline definition
+├── scripts/ # Shell scripts for automation and provisioning
+├── terraform/ # Terraform scripts for EC2 setup
+├── src/ # Node.js application source code
+└── README.md # Project documentation
+
+
+
+---
+
+## Setup & Deployment
+
+1. **Clone Repository**
+```bash
+git clone https://github.com/Gaurii-git/ci-cd-automation.git
+cd ci-cd-automation
+
+Run Jenkins Pipeline
+Configure Jenkins with GitHub credentials.
+Add the Jenkinsfile to a pipeline job.
+Run the pipeline to automatically build, deploy, and start the Node.js container.
+Access Application
+The app runs on http://<EC2_PUBLIC_IP>:3000.
